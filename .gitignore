@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime & debug screenshots (may contain student name, roll number, or photo)
+/*.png
+screenshots/
+
+# Virtual environments & secrets
+.env
+.venv/
+venv/
